@@ -1,0 +1,68 @@
+[
+  {
+    "case_name": "extract_player_name",
+    "input": "my name is Wu",
+    "expected": {
+      "player_profile": {
+        "name": "Wu"
+      }
+    }
+  },
+  {
+    "case_name": "extract_player_role_and_weapon",
+    "input": "I am a warrior and my weapon is a sword.",
+    "expected": {
+      "player_profile": {
+        "role": "warrior",
+        "weapon": "sword"
+      }
+    }
+  },
+  {
+    "case_name": "extract_lost_weapon_event",
+    "input": "I lost my sword after fighting a dragon.",
+    "expected": {
+      "player_profile": {
+        "weapon_status": "lost"
+      },
+      "important_events_contains": [
+        "sword",
+        "dragon"
+      ]
+    }
+  },
+  {
+    "case_name": "extract_active_quest",
+    "input": "I need to find a weapon store in the village.",
+    "expected": {
+      "quest_state": {
+        "status": "active"
+      },
+      "quest_state_contains": {
+        "current_goal": [
+          "weapon",
+          "store"
+        ],
+        "related_location": [
+          "village"
+        ]
+      }
+    }
+  },
+  {
+    "case_name": "extract_completed_quest",
+    "input": "I found the weapon store and bought a new sword.",
+    "expected": {
+      "player_profile": {
+        "weapon_status": "new"
+      },
+      "quest_state": {
+        "status": "completed"
+      },
+      "quest_history_contains": [
+        "weapon",
+        "sword"
+      ]
+    }
+  }
+]

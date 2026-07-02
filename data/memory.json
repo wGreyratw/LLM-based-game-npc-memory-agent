@@ -1,0 +1,20 @@
+{
+  "player_profile": {
+    "name": "",
+    "role": "",
+    "weapon": "",
+    "weapon_status": "new"
+  },
+  "conversation_memory": [],
+  "important_events": [],
+  "quest_state": {
+    "current_goal": "",
+    "status": "completed",
+    "related_location": "",
+    "related_npc": ""
+  },
+  "quest_history": [
+    "The player found the weapon store and bought a new sword."
+  ],
+  "npc_relationships": {}
+}

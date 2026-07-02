@@ -1,0 +1,41 @@
+[
+  {
+    "case_name": "retrieve_forge_for_blade_repair",
+    "query": "Where can I fix my blade?",
+    "expected_keywords": [
+      ["forge"],
+      ["repair", "swords"]
+    ]
+  },
+  {
+    "case_name": "retrieve_ashroot_for_dragon_fire_burns",
+    "query": "What can heal burns from dragon fire?",
+    "expected_keywords": [
+      ["ashroot"],
+      ["burns"]
+    ]
+  },
+  {
+    "case_name": "retrieve_old_forest_location",
+    "query": "Where is the old forest?",
+    "expected_keywords": [
+      ["old forest", "east"],
+      ["Alderbrook Village"]
+    ]
+  },
+  {
+    "case_name": "retrieve_village_name",
+    "query": "What is this village called?",
+    "expected_keywords": [
+      ["Alderbrook Village"]
+    ]
+  },
+  {
+    "case_name": "retrieve_nayuta_profile",
+    "query": "What kind of person is Nayuta?",
+    "expected_keywords": [
+      ["Nayuta"],
+      ["younger sister"]
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "scenario_name": "lost_sword_and_buy_new_sword",
+    "steps": [
+      "my name is Wu",
+      "I am a warrior and my weapon is a sword.",
+      "I lost my sword after fighting a dragon.",
+      "I need to find a weapon store in the village.",
+      "I found the weapon store and bought a new sword."
+    ],
+    "expected": {
+      "player_profile": {
+        "name": "Wu",
+        "role": "warrior",
+        "weapon": "sword",
+        "weapon_status": "new"
+      },
+      "quest_state": {
+        "status": "completed"
+      },
+      "important_events_contains": [
+        ["sword", "dragon"]
+      ],
+      "quest_history_contains": [
+        ["weapon", "store"],
+        ["new", "sword"]
+      ]
+    }
+  },
+  {
+    "scenario_name": "broken_sword_and_repair_quest",
+    "steps": [
+      "my name is Leo",
+      "I am a knight and my weapon is a sword.",
+      "My sword was broken in a battle with goblins.",
+      "I need to find a blacksmith to repair it.",
+      "I found the blacksmith and repaired my sword."
+    ],
+    "expected": {
+      "player_profile": {
+        "name": "Leo",
+        "role": "knight",
+        "weapon": "sword",
+        "weapon_status": "repaired"
+      },
+      "quest_state": {
+        "status": "completed"
+      },
+      "important_events_contains": [
+        ["sword", "broken"],
+        ["goblins"]
+      ],
+      "quest_history_contains": [
+        ["blacksmith"],
+        ["repaired", "sword"]
+      ]
+    }
+  },
+  {
+    "scenario_name": "mage_find_lost_book",
+    "steps": [
+      "my name is Aria",
+      "I am a mage.",
+      "I lost my spellbook in the old forest.",
+      "I need to search the old forest for my spellbook.",
+      "I found my spellbook near an ancient tree."
+    ],
+    "expected": {
+      "player_profile": {
+        "name": "Aria",
+        "role": "mage"
+      },
+      "quest_state": {
+        "status": "completed"
+      },
+      "important_events_contains": [
+        ["spellbook", "forest"]
+      ],
+      "quest_history_contains": [
+        ["found", "spellbook"]
+      ]
+    }
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "case_name": "retrieve_sword_memory",
+    "query": "Do you remember what happened to my sword?",
+    "memory": {
+      "player_profile": {
+        "name": "Wu",
+        "role": "warrior",
+        "weapon": "sword",
+        "weapon_status": "new"
+      },
+      "conversation_memory": [
+        "Player said: I am a warrior and my weapon is a sword.",
+        "Luna replied: Ah, a sword-wielding warrior.",
+        "Player said: I lost my sword after fighting a dragon.",
+        "Player said: I found the weapon store and bought a new sword."
+      ],
+      "important_events": [
+        "Lost sword after fighting a dragon."
+      ],
+      "quest_state": {
+        "current_goal": "Find a weapon store in the village",
+        "status": "completed",
+        "related_location": "village",
+        "related_npc": ""
+      },
+      "quest_history": [
+        "Bought a new sword from the weapon store."
+      ]
+    },
+    "expected_keywords": [
+      ["sword", "dragon"],
+      ["new", "sword"]
+    ]
+  },
+  {
+    "case_name": "retrieve_dragon_memory",
+    "query": "What happened with the dragon?",
+    "memory": {
+      "player_profile": {
+        "name": "Wu",
+        "role": "warrior",
+        "weapon": "sword",
+        "weapon_status": "lost"
+      },
+      "conversation_memory": [
+        "Player said: I fought a dragon near the mountain.",
+        "Luna replied: A dragon is no small foe."
+      ],
+      "important_events": [
+        "The player fought a dragon near the mountain.",
+        "The player lost his sword after the dragon fight."
+      ],
+      "quest_state": {
+        "current_goal": "",
+        "status": "",
+        "related_location": "mountain",
+        "related_npc": ""
+      },
+      "quest_history": []
+    },
+    "expected_keywords": [
+      ["dragon"],
+      ["sword"]
+    ]
+  },
+  {
+    "case_name": "retrieve_weapon_store_memory",
+    "query": "Where did I buy my new weapon?",
+    "memory": {
+      "player_profile": {
+        "name": "Wu",
+        "role": "warrior",
+        "weapon": "sword",
+        "weapon_status": "new"
+      },
+      "conversation_memory": [
+        "Player said: I need to find a weapon store in the village.",
+        "Player said: I found the weapon store and bought a new sword."
+      ],
+      "important_events": [],
+      "quest_state": {
+        "current_goal": "Find a weapon store in the village",
+        "status": "completed",
+        "related_location": "village",
+        "related_npc": ""
+      },
+      "quest_history": [
+        "Bought a new sword from the weapon store."
+      ]
+    },
+    "expected_keywords": [
+      ["weapon", "store"],
+      ["new", "sword"]
+    ]
+  }
+]
